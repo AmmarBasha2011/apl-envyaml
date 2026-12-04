@@ -1,0 +1,20 @@
+{
+  "name": "envyaml",
+  "package": "envyaml",
+  "version": "1.0.0",
+  "title": "مكتبة envyaml — مكتبة envyaml للغة APL للغة APL",
+  "description": "مكتبة envyaml للغة APL. كلمات عربية للغة APL تلف حزمة envyaml.",
+  "entry": "envyaml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "envyaml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "envyaml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-envyaml"
+}
