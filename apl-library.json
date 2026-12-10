@@ -3,7 +3,7 @@
  "package": "envyaml",
  "version": "1.0.0",
  "title": "مكتبة envyaml للغة APL",
- "description": "مكتبة envyaml للغة APL. كلمات عربية للغة APL تلف حزمة envyaml.",
+ "description": "قراءة إعدادات YAML بوصول سهل بأسماء عربية: جلب القيم وتنسيقها.",
  "entry": "envyaml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
